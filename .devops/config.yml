@@ -1,0 +1,13 @@
+# Configuración del DevOps Framework. El resto lo aportan sus defaults.
+version: "1.0"
+project:
+  name: node-monorepo
+  type: backend
+  structure: monorepo # un job por paquete de pnpm-workspace.yaml
+runtime:
+  language: node
+packageManager:
+  name: pnpm
+ci:
+  tests:
+    integration: { enabled: false, required: false }
